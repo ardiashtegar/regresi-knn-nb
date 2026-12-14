@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Prediksi Spesies Iris</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;550;650;700&display=swap">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="iris">
+    <header>
+        <strong>Machine Learning</strong>
+        <nav>
+            <a href="../index.html">Harga Rumah</a>
+            <a href="index.html" aria-current="page">Iris</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Prediksi Spesies Iris</h1>
+            <p class="deskripsi">Pilih model, masukkan ukuran bunga dalam sentimeter, lalu lihat spesies yang diprediksi.</p>
+            <div class="pilihan-model">
+                <label><input type="radio" name="model" value="knn" checked><span>KNN</span></label>
+                <label><input type="radio" name="model" value="gaussian"><span>Gaussian NB</span></label>
+                <label><input type="radio" name="model" value="categorical"><span>Categorical NB</span></label>
+            </div>
+            <p id="info-model" class="deskripsi"></p>
+        </section>
+
+        <div class="area-prediksi">
+            <form id="form-prediksi">
+                <div class="grup-isian">
+                    <div class="isian">
+                        <label for="sepal-length">Sepal length (cm)</label>
+                        <input type="number" id="sepal-length" step="any" min="0" placeholder="6.6" required>
+                    </div>
+                    <div class="isian">
+                        <label for="sepal-width">Sepal width (cm)</label>
+                        <input type="number" id="sepal-width" step="any" min="0" placeholder="3.0" required>
+                    </div>
+                    <div class="isian">
+                        <label for="petal-length">Petal length (cm)</label>
+                        <input type="number" id="petal-length" step="any" min="0" placeholder="5.5" required>
+                    </div>
+                    <div class="isian">
+                        <label for="petal-width">Petal width (cm)</label>
+                        <input type="number" id="petal-width" step="any" min="0" placeholder="2.0" required>
+                    </div>
+                </div>
+                <button type="submit">Prediksi</button>
+            </form>
+
+            <div class="hasil" aria-live="polite">
+                <p class="hasil-label">Hasil prediksi</p>
+                <p id="hasil-spesies" class="hasil-nilai"></p>
+                <p id="hasil-keterangan">Isi ukuran bunga, lalu klik Prediksi</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>Kelompok 4</footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
