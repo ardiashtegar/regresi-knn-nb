@@ -1,1 +1,1 @@
-**Live Website:** https://ardiashtegar.github.io/iris-knn-nb/
+**Live Website:** https://ardiashtegar.github.io/regresi-knn-nb/
