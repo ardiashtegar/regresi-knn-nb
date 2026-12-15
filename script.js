@@ -49,11 +49,13 @@ const tampilkanHasil = (harga) => {
     }
 
     teksHarga.textContent = `Rp ${formatAngka(harga)} juta`;
-    teksKeterangan.textContent = `Rata-rata meleset sekitar ${formatAngka(metrik.MAE)} juta`;
+    let keterangan = `Rata-rata meleset sekitar ${formatAngka(metrik.MAE)} juta`;
 
     if (harga >= 1000) {
-        teksKeterangan.textContent += `\nSekitar Rp ${formatAngka(harga / 1000, 2)} miliar`;
+        keterangan = `atau Rp ${formatAngka(harga / 1000, 2)} miliar\n` + keterangan;
     }
+
+    teksKeterangan.textContent = keterangan;
 };
 
 form.addEventListener("submit", (e) => {
